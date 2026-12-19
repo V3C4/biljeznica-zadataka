@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bilježnica zadataka</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Bilježnica zadataka</h1>
+    <div id="user-box" class="user-box" hidden>
+      <img id="user-photo" alt="Fotografija korisnika" referrerpolicy="no-referrer">
+      <div class="user-text">
+        <strong id="user-name"></strong>
+        <small id="user-email"></small>
+      </div>
+      <button id="logout-btn" class="btn btn-outline">Odjava</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Javni dio: vidi se samo kad korisnik NIJE prijavljen -->
+    <section id="login-section" class="sheet center">
+      <h2>Prijavi se i vodi svoje zadatke</h2>
+      <p>Zadaci se spremaju uz tvoj račun, pa ih vidiš na svakom uređaju.</p>
+      <button id="google-btn" class="btn btn-google">Prijavi se putem Googlea</button>
+      <button id="facebook-btn" class="btn btn-facebook" hidden>Prijavi se putem Facebooka</button>
+      <p id="auth-error" class="error" role="alert"></p>
+    </section>
+
+    <!-- Zaštićeni dio: vidi se samo nakon prijave -->
+    <section id="app-section" class="sheet" hidden>
+      <form id="todo-form">
+        <input id="todo-input" type="text" maxlength="200" placeholder="Šta treba uraditi?" required autocomplete="off">
+        <button class="btn btn-primary" type="submit">Dodaj zadatak</button>
+      </form>
+
+      <div id="filters" class="filters">
+        <button class="btn btn-outline active" data-filter="all">Svi</button>
+        <button class="btn btn-outline" data-filter="active">Aktivni</button>
+        <button class="btn btn-outline" data-filter="done">Završeni</button>
+      </div>
+
+      <ul id="todo-list"></ul>
+      <p id="empty-msg" class="muted">Lista je prazna. Upiši prvi zadatak iznad.</p>
+      <p id="counter" class="muted"></p>
+      <p id="app-error" class="error" role="alert"></p>
+    </section>
+  </main>
+
+  <footer>Seminarski rad 3 &bull; Vedran Karabdić &bull; IV2 &bull; Softversko inženjerstvo</footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
