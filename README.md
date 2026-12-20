@@ -9,7 +9,7 @@ Jednostavna web aplikacija za vođenje liste zadataka. Korisnik se prijavljuje p
 te može dodavati, označavati i brisati zadatke. Zadaci se spremaju u **Cloud Firestore**
 pod korisnikov ID, pa ih svaki korisnik vidi samo za sebe i na svim uređajima.
 
-**Live verzija:** https://TVOJ-PROJEKT.web.app  *(zamijeni nakon deploya)*
+**Live verzija:** https://v3c4.github.io/biljeznica-zadataka/
 
 ## Funkcionalnosti
 - Prijava putem Googlea (`signInWithPopup`), odjava (`signOut`)
